@@ -1,7 +1,7 @@
 BOOKING.COM CSV VALIDATION REPORT
 ==================================================
-CSV file: room_inventory_20261205_153834.csv
-Total records: 173
+CSV file: room_inventory_20261206_190040.csv
+Total records: 178
 Unique check-in dates: 30
 
 PROBLEMS
