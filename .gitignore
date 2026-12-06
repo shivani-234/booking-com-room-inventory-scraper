@@ -1,0 +1,34 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets
+.env
+.env.*
+
+# Generated CSV output: keep only the placeholder
+data/output/*
+!data/output/.gitkeep
+
+# Runtime logs: keep only the placeholder
+logs/*
+!logs/.gitkeep
+
+# Browser profiles and authentication state
+browser_data/
+playwright/.auth/
+.auth/
+
+# Local screenshots
+discovery/booking_listing.png
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db

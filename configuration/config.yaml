@@ -1,0 +1,57 @@
+project:
+  name: "Booking.com Room Inventory Scraper"
+  property_name: "Heaven & Harmony, Tapovan"
+  property_url: "https://www.booking.com/hotel/in/heaven-and-harmony-tapovan.en-gb.html"
+
+search:
+  days_to_check: 30
+  nights: 1
+  adults: 2
+  children: 0
+  rooms: 1
+  currency: "INR"
+  language: "en-gb"
+  locale: "en-GB"
+  timezone: "Asia/Kolkata"
+
+scraping:
+  headless: false
+  page_timeout_ms: 60000
+  post_load_wait_ms: 5000
+  minimum_delay_seconds: 3
+  max_attempts_per_date: 3
+
+  # Use the highest selectable quantity as an availability estimate.
+  # This is not confirmed total hotel inventory.
+  allow_quantity_selector_count: true
+
+
+selectors:
+  # Room category row
+  room_container: '#rooms_table tr[data-block-id]'
+
+  # Room category name
+  room_name: 'a.hprt-roomtype-link'
+
+  # Room type ID is stored in the link's id attribute
+  room_id: 'a.hprt-roomtype-link'
+  room_id_attribute: 'id'
+
+  # Price displayed for the room
+  price: '.bui-price-display__value'
+
+  # Quantity dropdown
+  quantity_selector: '.hprt-nos-select'
+  quantity_selector_may_be_capped: true
+
+  # Not yet verified
+  availability_text: ""
+  sold_out_indicator: ""
+  scarcity_message: ""
+  rate_plan: ""
+
+
+output:
+  directory: "data/output"
+  filename_prefix: "room_inventory"
+  log_directory: "logs"
