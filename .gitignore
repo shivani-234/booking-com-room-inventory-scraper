@@ -32,3 +32,14 @@ discovery/booking_listing.png
 # Operating system files
 .DS_Store
 Thumbs.db
+# Temporary discovery files and archives
+discovery/
+*.zip
+
+# Allow selected submission output files
+!data/output/sample_inventory.csv
+!data/output/sample_inventory.xlsx
+!data/output/validation_report.txt
+
+# Allow submission log
+!logs/submission_run.log
